@@ -1,129 +1,182 @@
-<h1 align="center"> 👋 Olá! Bem-vindo ao meu perfil Github.</h1>
 
-### <p align="center">Sobre mim</p>
+<h1 align="center">Olá, eu sou Victor Lopes! 👋</h1>
 
-<p align="center">
-  - 🧠 Explorando novas tecnologias e desenvolvendo soluções em software. <br/>
-  - 🎓 Estudando Ciências da Computação no UNIFESO. <br/>
-  - 💼 Trabalhando como desenvolvedor Jr com as tecnologias Delphi e C# no Grupo IOB. <br/>
-  - 🌱 Aprendendo mais sobre HTML, CSS, JS, React, Next e Nest, pois quero me especializar no desenvolvimento de aplicações web fullstack.
-</p>
-
-##
-### <p align="center">Minhas Skills</p>
-
-### <p align="center">Frontend</p>
-
-<p align="center"> 
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7" /> 
-</p>
-
-### <p align="center">Backend</p>
-
-<p align="center"> 
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,cs,dotnet,java,spring&perline=7" /> 
-</p>
-
-### <p align="center">Banco de Dados</p>
-
-<p align="center"> 
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&perline=4" /> 
-</p>
-
-### <p align="center">Utilidades</p>
-
-<p align="center"> 
-  <img src="https://skillicons.dev/icons?i=kubernetes,postman" /> 
-</p>
-
-### <p align="center">DevOps</p>
-
-<p align="center"> 
-  <img src="https://skillicons.dev/icons?i=git,aws,bitbucket" /> 
-</p>
-
-### <p align="center">Ferramentas de desenvolvimento</p>
-
-<p align="center"> 
-  <img src="https://skillicons.dev/icons?i=visualstudio,vscode" /> 
-</p>
-
---- 
-### <p align="center">Experiência de Trabalho</p>
+<h3 align="center">
+  Software Developer | C# & .NET | Delphi | Back-end
+</h3>
 
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4D0BAQHIk9RVIyJtDA/company-logo_200_200/company-logo_200_200/0/1735252571181/grupo_iob_logo?e=1747872000&v=beta&t=CJoTifqYRq4mf3VC8KGpBsqMl9qZERm9FEddcb0Daag" height="100"/>
+  <a href="https://www.linkedin.com/in/victor-lopes-7537121b5/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:victorlopesbelodev@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
-
-<p align="center">
-  <strong>Desenvolvedor Jr</strong> <br/>
-  <a href="https://www.iob.com.br/" target="_blank">Grupo IOB</a> • Tempo integral • Remoto <br/>
-  set de 2024 - o momento <br/>
-  Linguagens & Tecnologias: <code>Delphi</code>, <code>C#</code>, <code>SQL</code>, <code>MySQL</code>, <code>Git</code>, <code>Visual Studio</code>, <code>RAD Studio</code> <br/>
-  Atuo no time de desenvolvimento do sistema <strong>Minha Gestão Contábil</strong>, no módulo Fiscal, realizando manutenções e criando novas rotinas no sistema. Trabalho com a metodologia <strong>Scrum</strong> e ferramentas como <strong>Visual Studio</strong>, <strong>RAD Studio</strong>, <strong>SQL</strong> e <strong>Git</strong>.
-</p>
-
-<br/>
-
-<p align="center">
-  <strong>Desenvolvedor Trainee</strong> <br/>
-  <a href="https://www.iob.com.br/" target="_blank">Grupo IOB</a> • Trainee • Remoto <br/>
-  mai de 2023 - set de 2024 • 1 ano 5 meses <br/>
-  Linguagens & Tecnologias: <code>Delphi</code>, <code>C#</code>, <code>SQL</code>, <code>MySQL</code>, <code>Git</code>, <code>Visual Studio</code>, <code>RAD Studio</code> <br/>
-  Atuei no desenvolvimento e manutenção do <strong>Minha Gestão Contábil</strong>, auxiliando na implementação de novas funcionalidades e correção de bugs.
-</p>
-
-##
-
-### <p align="center">Para encontre-me para uma descrição mais detalhada da minha experiência de trabalho, educação e certificação</p>
-
-
-<p align="center"> 
-  <a href="https://www.linkedin.com/in/victor-lopes-7537121b5/" target="_blank" rel="noopener noreferrer"> 
-    <img src="https://skillicons.dev/icons?i=linkedin" /> 
-  </a> 
-  <a href="mailto:victorlopesbelodev@gmail.com"> 
-    <img src="https://skillicons.dev/icons?i=gmail" /> 
-  </a> 
-</p>
-
-
-<br/>
 
 ---
-### ⚙️ GitHub Analytics
 
-<table align="center">
-  <tr>
-    <td>
-      <img
-        align="left"
-        src="https://github-readme-stats.vercel.app/api?username=Victor-Lopes-Belo&theme=dark&hide_border=false&include_all_commits=true"
-        alt="Github Stats"
-      />
-    </td>
-    <td>
-      <img
-        align="left"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Victor-Lopes-Belo&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
-        alt="Github Stats"
-      />
-    </td>
-  </tr>
-</table>
+## 👨‍💻 Sobre mim
 
---- 
+Sou Desenvolvedor de Software com mais de três anos de experiência em desenvolvimento, manutenção e evolução de sistemas de gestão empresarial, com atuação no segmento fiscal e contábil.
 
-### 🏆 GitHub Profile Trophy
+Atualmente, trabalho no **Grupo IOB**, utilizando tecnologias como Delphi, C#, .NET e SQL Server, atuando no desenvolvimento de funcionalidades, integrações entre sistemas, análise de regras de negócio e resolução de problemas complexos.
+
+Sou formado em Ciência da Computação pela UNIFESO e, em 2027, inicio uma nova etapa da minha formação com a pós-graduação em Arquitetura de Sistemas .NET pela FIAP, buscando aprofundar meus conhecimentos em tecnologias com as quais já trabalho e que fazem parte dos meus interesses profissionais.
+
+Tenho interesse em engenharia de software, arquitetura de sistemas, desenvolvimento back-end e boas práticas de programação.
+
+---
+
+## 🎓 Formação acadêmica
+
+| Formação | Instituição | Situação |
+|---|---|---|
+| Pós-graduação em Arquitetura de Sistemas .NET | FIAP | Início em 2027 |
+| Bacharelado em Ciência da Computação | UNIFESO | Concluído em 2026 |
+
+---
+
+## 🚀 Tecnologias e ferramentas
+
+<h3 align="center">Stack principal</h3>
 
 <p align="center">
-  <a
-    href="https://github.com/ryo-ma/github-profile-trophy"
-    title="repositório de troféus"
-  >
-    <img
-      width="800"
-      src="https://github-profile-trophy.vercel.app/?username=Victor-Lopes-Belo&column=8&theme=darkhub&no-frame=true&no-bg=true"
-    />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet&perline=8" height="48"/>
+  <img src="https://img.shields.io/badge/Delphi-EE1F35?style=for-the-badge&logo=delphi&logoColor=white" height="48"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48"/>
+</p>
+
+<h3 align="center">Back-end</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,nodejs,nestjs,prisma&perline=7"/>
+</p>
+
+<h3 align="center">Banco de dados</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb&perline=5"/>
+</p>
+
+<h3 align="center">Front-end</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7"/>
+</p>
+
+<h3 align="center">DevOps e versionamento</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,bitbucket,aws,kubernetes&perline=7"/>
+</p>
+
+<h3 align="center">Ferramentas de desenvolvimento</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,postman&perline=7"/>
+  <img src="https://img.shields.io/badge/RAD_Studio-EE1F35?style=for-the-badge&logo=delphi&logoColor=white" height="48"/>
+</p>
+
+---
+
+## 📚 Áreas de interesse e desenvolvimento
+
+- Engenharia de Software
+- Arquitetura de Sistemas
+- C# e ecossistema .NET
+- ASP.NET Core e APIs REST
+- Clean Architecture
+- SOLID e Design Patterns
+- Programação Orientada a Objetos
+- Testes automatizados
+- Integração entre sistemas
+- Modelagem e otimização de bancos de dados
+
+---
+
+## 💼 Experiência profissional
+
+### Desenvolvedor de Software Júnior
+
+**[Grupo IOB](https://www.iob.com.br/)**  
+Setembro de 2024 — Atualmente | Remoto
+
+Atuação no desenvolvimento e evolução do sistema Minha Gestão Contábil, no módulo Fiscal, trabalhando com sistemas de gestão empresarial e regras de negócio complexas.
+
+- Desenvolvimento e manutenção de funcionalidades.
+- Investigação e resolução de problemas complexos.
+- Desenvolvimento e manutenção de integrações fiscais.
+- Análise e implementação de regras de negócio.
+- Consultas e manipulação de dados em SQL Server.
+- Colaboração técnica e compartilhamento de conhecimento com a equipe.
+- Atuação em ambiente de desenvolvimento ágil com Scrum.
+
+**Tecnologias:** `Delphi` `C#` `.NET` `SQL Server` `Git` `Visual Studio` `RAD Studio`
+
+### Desenvolvedor de Software Trainee
+
+**[Grupo IOB](https://www.iob.com.br/)**  
+Maio de 2023 — Setembro de 2024 | Remoto
+
+Atuação no desenvolvimento e manutenção do sistema Minha Gestão Contábil, contribuindo para a implementação de funcionalidades, correção de bugs e evolução das rotinas fiscais.
+
+**Tecnologias:** `Delphi` `C#` `SQL` `Git` `Visual Studio` `RAD Studio`
+
+---
+
+## 🎯 Direcionamento profissional
+
+Meu objetivo é consolidar minha carreira em engenharia de software, aprofundando meus conhecimentos em desenvolvimento back-end, arquitetura de sistemas e no ecossistema .NET.
+
+Busco desenvolver soluções robustas, escaláveis e sustentáveis, valorizando a qualidade do código, a colaboração e a melhoria contínua.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img
+    height="170em"
+    src="https://github-readme-stats.vercel.app/api?username=Victor-Lopes-Belo&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"
+  />
+  <img
+    height="170em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Victor-Lopes-Belo&layout=compact&theme=tokyonight&hide_border=true"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Victor-Lopes-Belo&theme=tokyonight&hide_border=true"
+  />
+</p>
+
+---
+
+## 🏆 GitHub Profile Trophy
+
+<p align="center">
+  <img
+    width="800"
+    src="https://github-profile-trophy.vercel.app/?username=Victor-Lopes-Belo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7"
+  />
+</p>
+
+---
+
+## 📫 Vamos nos conectar?
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/victor-lopes-7537121b5/">
+    <img src="https://skillicons.dev/icons?i=linkedin"/>
   </a>
+  <a href="mailto:victorlopesbelodev@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Victor-Lopes-Belo&color=blue&style=flat-square&label=Visualizações+do+perfil"/>
 </p>
